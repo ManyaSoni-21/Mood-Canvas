@@ -4,10 +4,10 @@ A creative journaling app where people log their moods and reflect through writi
 ## Tech Stack
 - Frontend: Next.js (React), Tailwind CSS
 - Backend: Express
-- Database: MangoDB
+- Database: MongoDB
 - Auth: JWT
 - AI: Gemini API
-- Deployment: Vercel + Render
+- Deployment: Vercel + Rendser
 
 ## Setup
 Coming soon.
