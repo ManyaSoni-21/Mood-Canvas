@@ -1,9 +1,9 @@
-export default function Home(){
+import Navbar from '@/components/Navbar';
+export default function Home() {
   return (
-    <main className="p-10">
-      <h1 className="text-4xl font-bold text-red-500">
-        Tailwind is working!
-      </h1>
-    </main>
+    <div>
+      <Navbar />
+      <h1 className="p-6 text-4xl font-bold text-red-500">Home Page</h1>
+    </div>
   );
 }
